@@ -63,6 +63,7 @@ export const ALLOWED_PERMISSIONS = [
   { key: "testReportDownload", label: "টেস্ট রিপোর্ট প্রিন্ট/ডাউনলোড", module: "testReport", for: "both" },
   { key: "testReportUpload", label: "টেস্ট রিপোর্ট আপলোড", module: "testReport", for: "both" },
   { key: "manageProducts", label: "পণ্য, ঔষধ, সেবা ম্যানেজমেন্ট", module: "setup", for: "both" },
+  { key: "manageBloodBank", label: "Manage Blood Bank", module: "bloodBank", for: "both" },
   { key: "manageReferrers", label: "রেফারার ম্যানেজমেন্ট", module: "setup", for: "both" },
   { key: "manageDoctors", label: "ডাক্তার ম্যানেজমেন্ট", module: "setup", for: "both" },
   { key: "manageTests", label: "টেস্টের মূল্য ও কমিশন", module: "setup", for: "both" },

@@ -6,8 +6,6 @@ import swaggerUi from "@fastify/swagger-ui";
 import fastifyCookie from "@fastify/cookie";
 import dotenv from "dotenv";
 
-
-
 // Plugins
 import authPlugin from "./plugins/auth.js";
 import smsPlugin from "./plugins/sms.js";
@@ -34,7 +32,6 @@ import admissionSpaceRoutes from "./routes/setup/admissionSpace.js";
 // Help Center Route
 import helpCenterRoutes from "./routes/helpCenter/helpCenter.js";
 
-
 // Invoice / Outdoor Routes
 import invoiceRoutes from "./routes/invoice/invoice.js";
 
@@ -52,6 +49,9 @@ import outdoorReportRoutes from "./routes/report/outdoorReports.js";
 
 // Indoor Report Routes
 import indoorReportRoutes from "./routes/report/indoorReports.js";
+
+// Blood Bank
+import bloodBankRoutes from "./routes/bloodBank/bloodBank.js";
 
 // Demo Report
 import demoReportViewRoutes from "./routes/demoReportView/demoReportView.js";
@@ -147,7 +147,6 @@ await fastify.register(swaggerUi, {
 // ── 7. Routes
 const API = "/v1";
 
-
 // Auth
 fastify.register(authRoutes, { prefix: API });
 
@@ -182,8 +181,11 @@ fastify.register(testConfigRoutes, { prefix: API });
 fastify.register(outdoorReportRoutes, { prefix: API });
 // Indoor Reports
 fastify.register(indoorReportRoutes, { prefix: API });
+// Blood Bank
+fastify.register(bloodBankRoutes, { prefix: API });
+
 // Demo Report View
-fastify.register(demoReportViewRoutes, { prefix: API})
+fastify.register(demoReportViewRoutes, { prefix: API });
 
 fastify.register(accountRoutes, { prefix: API });
 fastify.register(billingRoutes, { prefix: API });
@@ -192,7 +194,7 @@ fastify.register(indoorPatientRoutes, { prefix: API });
 fastify.register(admissionSpaceRoutes, { prefix: API });
 fastify.register(staticDataRoutes, { prefix: API });
 
-// Support Route 
+// Support Route
 fastify.register(helpCenterRoutes, { prefix: API });
 
 fastify.register(internalRoutes); // no /v1 prefix — internal only
